@@ -1,0 +1,5 @@
+1. [Adding Riko as a dependency in your project](#)
+2. [Log into Upstox](#)
+3. [Connect to Upstox WebSocket](#)
+4. [Fetch data from Upstox](#)
+5. [Place order on Upstox](#)
