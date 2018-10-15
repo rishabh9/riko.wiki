@@ -1,4 +1,4 @@
-1. [Adding Riko as a dependency in your project](#)
+1. [Including Riko in your project](https://github.com/rishabh9/riko/wiki/Including-Riko-in-your-project)
 2. [Log into Upstox](#)
 3. [Connect to Upstox WebSocket](#)
 4. [Fetch data from Upstox](#)
