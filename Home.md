@@ -6,10 +6,7 @@ Riko is a third-party Java library for accessing Upstox API.
 
 ## Contents
 
-1. [Requirements](#)
+1. [Requirements, configuration & Progaurd](#)
 2. [Examples](#)
-3. [Quirks](#)
-4. [Configuration](#)
-5. [Progaurd](#)
-
+3. [Riko's quirks](#)
 
