@@ -85,6 +85,8 @@ WrappedWebSocket socket = service.connect(subscribers);
 
 _Note_: The `WebSocketService::connect()` takes a `List<MessageSubscriber>`.
 
+_Note_: Before connecting to Upstox's WebSocket, Riko automatically retrieves the [best connection parameters](https://upstox.com/developer/api/v1/docs/?shell#socket-params) required to provide a stable WebSocket connection with Upstox and uses them while to make the connection.
+
 ## Sample of Multiple subscribers
 
 ### 1. Declare your various subscribers
