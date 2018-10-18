@@ -1,4 +1,4 @@
-You can add Riko in your project as follows:
+You can add Riko as a dependency in your project as follows:
 
 ### For Maven based project
 
