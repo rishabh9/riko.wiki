@@ -3,7 +3,7 @@
 2. [Log into Upstox](https://github.com/rishabh9/riko/wiki/Log-into-Upstox)
 3. [Connect to Upstox WebSocket](https://github.com/rishabh9/riko/wiki/Connecting-to-WebSocket)
 
-There's a demo project available for your reference [here](https://github.com/rishabh9/riko-starter), demonstrating the usage of Riko. You can also use it as a starter for your own project.
+There's a demo project `riko-starter`, available for your reference [here](https://github.com/rishabh9/riko-starter), demonstrating the usage of Riko. Feel free to use it as a starter for your own project.
 
 <sub>
   <h4>ATTENTION</h4>
@@ -17,6 +17,7 @@ There's a demo project available for your reference [here](https://github.com/ri
         <li>Historical API (Access to OHLC data)</li>
       </li>
       <li>You have access to your <em>app's</em> <b>API Key</b> and <b>API Secret</b>.
+      <li>All examples use the code samples from the demo project <code>riko-starter</code>.</li>
     </ol>
   </p>
 </sub>
