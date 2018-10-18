@@ -16,6 +16,7 @@ There's a demo project available for your reference [here](https://github.com/ri
         <li>Interactive API (Access to Orders, Positions, Holdings, limits)</li>
         <li>Historical API (Access to OHLC data)</li>
       </li>
+      <li>You have access to your <em>app's</em> <b>API Key</b> and <b>API Secret</b>.
     </ol>
   </p>
 </sub>
