@@ -1,5 +1,17 @@
+## Contents
 1. [Including Riko in your project](https://github.com/rishabh9/riko/wiki/Including-Riko-in-your-project)
 2. [Log into Upstox](https://github.com/rishabh9/riko/wiki/Log-into-Upstox)
 3. [Connect to Upstox WebSocket](https://github.com/rishabh9/riko/wiki/Connecting-to-WebSocket)
 
 There's a demo project available for your reference [here](https://github.com/rishabh9/riko-starter), demonstrating the usage of Riko. You can also use it as a starter for your own project.
+
+<sub>
+<h4>ATTENTION</h4>
+<p>The following assumption is made for the examples:
+<ol>
+<li>You have an account with <a href="https://upstox.com/">Upstox</a>.</li>
+<li>You have created an <em>app</em> under <a href="https://developer.upstox.com/">Upstox's Developer Account</a>.</li>
+<li>For the same <em>app</em> discussed above, you have subscribed to both <em>Interactive API (Access to Orders, Positions, Holdings, limits)</em> and <em>Historical API (Access to OHLC data)</em>.</li>
+</ol>
+</p>
+</sub>
