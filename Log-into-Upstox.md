@@ -1,5 +1,5 @@
-## Setting up a callback URL
-
+## Setting up a Redirect URI
+You'll need a web application to receive the token as part of the Upstox's OAuth process.
 
 1. Setup a call back url. Also called redirect url. In example below I am going to use `http://myCallbackUrl:8080/catchit`. Ensure you have configured the same on your Upstox application preferences/settings.
 2. Ask for the `code` (from the browser):
