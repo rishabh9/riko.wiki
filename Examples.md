@@ -1,7 +1,9 @@
 ## Contents
 1. [Including Riko in your project](https://github.com/rishabh9/riko/wiki/Including-Riko-in-your-project)
-2. [Log into Upstox](https://github.com/rishabh9/riko/wiki/Log-into-Upstox)
-3. [Connect to Upstox WebSocket](https://github.com/rishabh9/riko/wiki/Connecting-to-WebSocket)
+2. [implement UpstoxAuthService](https://github.com/rishabh9/riko/wiki/Implement-UpstoxAuthService)
+3. [Creating beans](https://github.com/rishabh9/riko/wiki/Creating-beans)
+4. [Log into Upstox](https://github.com/rishabh9/riko/wiki/Log-into-Upstox)
+5. [Connect to Upstox WebSocket](https://github.com/rishabh9/riko/wiki/Connecting-to-WebSocket)
 
 There's a demo project `riko-starter`, available for your reference [here](https://github.com/rishabh9/riko-starter), demonstrating the usage of Riko. Feel free to use it as a starter for your own project.
 
