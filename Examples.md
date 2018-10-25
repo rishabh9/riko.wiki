@@ -1,6 +1,6 @@
 ## Contents
 1. [Including Riko in your project](https://github.com/rishabh9/riko/wiki/Including-Riko-in-your-project)
-2. [implement UpstoxAuthService](https://github.com/rishabh9/riko/wiki/Implement-UpstoxAuthService)
+2. [Implement UpstoxAuthService](https://github.com/rishabh9/riko/wiki/Implement-UpstoxAuthService)
 3. [Creating beans](https://github.com/rishabh9/riko/wiki/Creating-beans)
 4. [Log into Upstox](https://github.com/rishabh9/riko/wiki/Log-into-Upstox)
 5. [Connect to Upstox WebSocket](https://github.com/rishabh9/riko/wiki/Connecting-to-WebSocket)
