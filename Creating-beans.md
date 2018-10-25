@@ -39,4 +39,4 @@ public class ApplicationConfiguration {
 }
 ```
 
-Don't forget to declare your `UpstoxAuthService`'s implementation with `@Service` or `@Component`.
+Don't forget to declare your `UpstoxAuthService`'s implementation with `@Service("upstoxAuthService")` or `@Component("upstoxAuthService")`.
