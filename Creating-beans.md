@@ -1,4 +1,5 @@
 Are you using Spring in your project? You can have the following configuration to make things simple.
+Even if you are using Riko in a non-Spring project, refer the code below to get the drift. ^_^
 
 ```java
 @Configuration
