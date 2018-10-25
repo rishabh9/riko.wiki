@@ -53,11 +53,9 @@ public ModelAndView callback(@RequestParam(required = false) String code)
 
     // Prepare the request with the 'code' you just received
     final TokenRequest tokenRequest = new TokenRequest(code, GRANT_TYPE, REDIRECT_URI);
-    // Provide your API Key and API Secret
-    final ApiCredentials credentials = new ApiCredentials(API_KEY, API_SECRET);
     try {
         // Make the request to retrieve the access token
-        final AccessToken accessToken = new LoginService(tokenRequest, credentials).getAccessToken();
+        final AccessToken accessToken = loginService.getAccessToken(tokenRequest).get();
         // Save the 'accessToken' into a database
         ...
     } catch (ExecutionException | InterruptedException e) {
