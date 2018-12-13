@@ -6,18 +6,18 @@ You can add Riko as a dependency in your project as follows:
 <dependency>
     <groupId>com.github.rishabh9</groupId>
     <artifactId>riko</artifactId>
-    <version>2.0.1</version>
+    <version>2.0.2</version>
 </dependency>
 ```
 
 ### For Gradle based project
 ```groovy
 dependencies {
-    implementation 'com.github.rishabh9:riko:2.0.1'
+    implementation 'com.github.rishabh9:riko:2.0.2'
 }
 ```
 
 ### For SBT based project
 ```scala
-libraryDependencies += "com.github.rishabh9" % "riko" % "2.0.1"
+libraryDependencies += "com.github.rishabh9" % "riko" % "2.0.2"
 ```
